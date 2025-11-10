@@ -1,0 +1,12 @@
+
+.error {
+    color: red;
+}
+
+.columns {
+    display: flex;
+}
+
+td {
+    padding: 10px;
+}
